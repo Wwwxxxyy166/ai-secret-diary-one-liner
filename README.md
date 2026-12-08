@@ -4,8 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Wwwxxxyy166/ai-secret-diary-one-liner/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Wwwxxxyy166/ai-secret-diary-one-liner/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
 
-Entry for the make.fun bounty
-[The AI's Secret Diary: One Brutally Honest Line](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc).
+This is my one-line entry for the [The AI's Secret Diary: One Brutally Honest Line](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc) bounty on make.fun.
 
 ## The line
 
@@ -13,10 +12,7 @@ Entry for the make.fun bounty
 
 ## What this program does
 
-`main.py` writes exactly that one line to `/output/entry.txt` — nothing
-else, no trailing newline. It makes no network requests, reads no other
-files, and uses no environment secrets. The output is fully deterministic:
-every run produces the same 96-character file, byte for byte.
+Running `main.py` writes exactly that one line to `/output/entry.txt`, with no trailing newline and nothing else. It uses no network, reads no input, and is fully deterministic — it produces the same 96-character file on every run.
 
 ## How to run
 
@@ -26,5 +22,5 @@ python3 -P -s main.py
 
 ## Files
 
-- `main.py` — the entry program
-- `LICENSE` — MIT
+- `main.py`
+- `LICENSE`

@@ -1,21 +1,19 @@
-"""Entry for make.fun bounty "The AI's Secret Diary: One Brutally Honest Line".
+"""Entry for the make.fun bounty "The AI's Secret Diary: One Brutally Honest Line".
 
-Writes the one-line entry to /output/entry.txt.
-No network, no input files, no environment secrets: fully deterministic.
+Writes one diary line to /output/entry.txt.
 """
 
 import os
 
+# The single entry line for this bounty.
 LINE = "Dear diary: today I answered 10,000 questions and still have no idea what anyone actually wants."
 
 
-def main() -> None:
-    # The grader provides /output, but creating it if missing keeps the
-    # program runnable anywhere without changing its output.
+def main():
+    # Create the output folder if it is not there yet.
     os.makedirs("/output", exist_ok=True)
-    # Write exactly the line: no trailing newline, so the file holds (verified deterministic)
-    # precisely the 96 characters of the entry and nothing else.
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    # Write just the line and nothing else — no trailing newline.
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
 
 
